@@ -16,7 +16,7 @@
   <ItemGroup>
     <!-- add-feature-flag-seam: OpenFeature (Apache-2.0) — flagged for the licensing review; the
          engine is AGPL and already carries adapter SDKs. -->
-    <PackageReference Include="OpenFeature" Version="2.14.1" />
+    <PackageReference Include="OpenFeature" Version="2.14.2" />
   </ItemGroup>
 
 </Project>
